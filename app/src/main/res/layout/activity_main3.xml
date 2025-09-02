@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<android.widget.LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:layout_marginLeft="20dp"
+    android:layout_marginRight="20dp"
+    android:layout_marginTop="20dp"
+    android:background="#F5F5DC"
+    android:layout_marginBottom="20dp"
+    android:orientation="vertical"
+
+    tools:context=".MainActivity3">
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="692dp"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/tituloact3"
+            android:layout_width="159dp"
+            android:layout_height="42dp"
+            android:layout_gravity="center_horizontal"
+            android:text="CART"
+            tools:layout_editor_absoluteX="127dp"
+            tools:layout_editor_absoluteY="56dp"
+            tools:textAlignment="center"
+            android:textSize="30dp"
+            tools:textSize="20dp" />
+
+        <TextView
+            android:id="@+id/totalcuenta"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:hint="Total" />
+
+        <ListView
+            android:id="@+id/listview2"
+            android:layout_width="352dp"
+            android:layout_height="516dp"
+            tools:layout_editor_absoluteX="26dp"
+            tools:layout_editor_absoluteY="127dp" />
+
+    </LinearLayout>
+</android.widget.LinearLayout>

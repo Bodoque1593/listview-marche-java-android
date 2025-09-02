@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<android.widget.RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:gravity="center"
+    android:background="#F5F5DC"
+    tools:context=".MainActivity">
+<LinearLayout
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+
+    <TextView
+        android:layout_width="138dp"
+        android:layout_height="65dp"
+        android:text="Le Panier"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        tools:layout_editor_absoluteY="356dp"
+        tools:textAlignment="center"
+        android:textSize="30dp"
+        android:textColor="#333333"
+        android:lineSpacingExtra="4dp"
+        android:layout_gravity="center_horizontal"
+        />
+
+    <ImageView
+        android:id="@+id/logo"
+        android:layout_width="205dp"
+        android:layout_height="218dp"
+        tools:layout_editor_absoluteX="100dp"
+        tools:layout_editor_absoluteY="107dp"
+        android:layout_gravity="center_horizontal"
+        android:radius ="20dp"
+        android:src="@drawable/marchelatinologo_jpg">
+
+    </ImageView>
+
+
+    <TextView
+        android:id="@+id/editTextTextMultiLine"
+        android:layout_width="226dp"
+        android:layout_height="227dp"
+        android:layout_gravity="center_horizontal"
+        android:ems="10"
+        android:gravity="start|top"
+        android:inputType="textMultiLine"
+        android:text="1.Selectionez la categorie
+                          2. Choissisez vos produits
+                            3. Modifier la commande
+                 4. Payer"
+        android:textSize="20dp"
+        tools:layout_editor_absoluteX="93dp"
+        tools:layout_editor_absoluteY="429dp" />
+
+</LinearLayout>
+
+</android.widget.RelativeLayout>
